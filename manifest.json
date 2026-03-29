@@ -1,0 +1,23 @@
+{
+  "sha256": "d135ba612adcd8791fab17f6603c84ac5b603c1ff8f36fcf005bf593b0e227f5",
+  "updated_at": "2026-03-29T02:54:53.973897+00:00",
+  "domain_count": 152903,
+  "version": "2026-03-29-v1",
+  "feeds": {
+    "openphish": {
+      "ok": true,
+      "count": 300,
+      "error": null
+    },
+    "urlhaus": {
+      "ok": true,
+      "count": 7945,
+      "error": null
+    },
+    "certpl": {
+      "ok": true,
+      "count": 147653,
+      "error": null
+    }
+  }
+}
